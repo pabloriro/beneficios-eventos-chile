@@ -1,0 +1,231 @@
+{
+  "fecha_actualizacion": "2026-01-29T14:08:49.587781",
+  "total": 15,
+  "eventos": [
+    {
+      "id": "cultura-0",
+      "titulo": "Océano: los peces inundan la calle - Festival Teatro a Mil 2026Región de Valpara...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Coquimbo",
+        "comuna": "Coquimbo",
+        "lugar": "Océano: los peces inundan la calle - Festival Teat..."
+      },
+      "tipo": "Teatro",
+      "descripcion": "Océano: los peces inundan la calle - Festival Teatro a Mil 2026Región de ValparaísoGratis4 ene\n-\n29 eneTeatroTaller de Artes Visuales (dibujo, collage, diorama y pintura)Región Metropolitana de SantiagoGratis8 ene\n-\n29 eneArtes visualesLaboratorio gráfico BAJ Metropolitana: \"Entre cal, aceite y canto\"Región Metropolitana de SantiagoGratis15 ene\n-\n29 eneArtes visualesExposición “Agitando superficies”Región Metropolitana de SantiagoGratis15 ene\n-\n29 eneArtes visualesLuisa de América - Festival Tea",
+      "url": "https://chilecultura.gob.cl/events/36466",
+      "imagen": "https://picsum.photos/400/300?random=20"
+    },
+    {
+      "id": "cultura-1",
+      "titulo": "Taller de Artes Visuales (dibujo, collage, diorama y pintura)Región Metropolitan...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Metropolitana",
+        "comuna": "Santiago",
+        "lugar": "Taller de Artes Visuales (dibujo, collage, diorama..."
+      },
+      "tipo": "Exposición",
+      "descripcion": "Taller de Artes Visuales (dibujo, collage, diorama y pintura)Región Metropolitana de SantiagoGratis8 ene\n-\n29 eneArtes visuales",
+      "url": "https://chilecultura.gob.cl/events/36319",
+      "imagen": "https://picsum.photos/400/300?random=2"
+    },
+    {
+      "id": "cultura-2",
+      "titulo": "Laboratorio gráfico BAJ Metropolitana: \"Entre cal, aceite y canto\"Región Metropo...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Metropolitana",
+        "comuna": "Santiago",
+        "lugar": "Laboratorio gráfico BAJ Metropolitana: \"Entre cal,..."
+      },
+      "tipo": "Exposición",
+      "descripcion": "Laboratorio gráfico BAJ Metropolitana: \"Entre cal, aceite y canto\"Región Metropolitana de SantiagoGratis15 ene\n-\n29 eneArtes visuales",
+      "url": "https://chilecultura.gob.cl/events/36921",
+      "imagen": "https://picsum.photos/400/300?random=3"
+    },
+    {
+      "id": "cultura-3",
+      "titulo": "Exposición “Agitando superficies”Región Metropolitana de SantiagoGratis15 ene\n-\n...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Metropolitana",
+        "comuna": "Santiago",
+        "lugar": "Exposición “Agitando superficies”Región Metropolit..."
+      },
+      "tipo": "Exposición",
+      "descripcion": "Exposición “Agitando superficies”Región Metropolitana de SantiagoGratis15 ene\n-\n29 eneArtes visuales",
+      "url": "https://chilecultura.gob.cl/events/36930",
+      "imagen": "https://picsum.photos/400/300?random=1"
+    },
+    {
+      "id": "cultura-4",
+      "titulo": "Luisa de América - Festival Teatro a Mil 2026Región Metropolitana de SantiagoGra...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Metropolitana",
+        "comuna": "Santiago",
+        "lugar": "Luisa de América - Festival Teatro a Mil 2026Regió..."
+      },
+      "tipo": "Teatro",
+      "descripcion": "Luisa de América - Festival Teatro a Mil 2026Región Metropolitana de SantiagoGratis19 ene\n-\n29 eneTeatro",
+      "url": "https://chilecultura.gob.cl/events/36792",
+      "imagen": "https://picsum.photos/400/300?random=21"
+    },
+    {
+      "id": "cultura-5",
+      "titulo": "Taller:\"Aventuras con palabras\"Región de CoquimboGratis27 ene\n-\n29 eneBibliovera...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Coquimbo",
+        "comuna": "Coquimbo",
+        "lugar": "Taller:\"Aventuras con palabras\"Región de CoquimboG..."
+      },
+      "tipo": "Exposición",
+      "descripcion": "Taller:\"Aventuras con palabras\"Región de CoquimboGratis27 ene\n-\n29 eneBiblioverano",
+      "url": "https://chilecultura.gob.cl/events/36555",
+      "imagen": "https://picsum.photos/400/300?random=3"
+    },
+    {
+      "id": "cultura-6",
+      "titulo": "Perro Muerto - Santiago Off 2026Región Metropolitana de Santiago27 ene\n-\n29 eneT...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Metropolitana",
+        "comuna": "Santiago",
+        "lugar": "Perro Muerto - Santiago Off 2026Región Metropolita..."
+      },
+      "tipo": "Teatro",
+      "descripcion": "Perro Muerto - Santiago Off 2026Región Metropolitana de Santiago27 ene\n-\n29 eneTeatro",
+      "url": "https://chilecultura.gob.cl/events/36693",
+      "imagen": "https://picsum.photos/400/300?random=20"
+    },
+    {
+      "id": "cultura-7",
+      "titulo": "FICValdivia en Verano 2026Región de Los RíosGratis27 ene\n-\n29 eneCine...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Los Ríos",
+        "comuna": "Valdivia",
+        "lugar": "FICValdivia en Verano 2026Región de Los RíosGratis..."
+      },
+      "tipo": "Cine",
+      "descripcion": "FICValdivia en Verano 2026Región de Los RíosGratis27 ene\n-\n29 eneCine",
+      "url": "https://chilecultura.gob.cl/events/37079",
+      "imagen": "https://picsum.photos/400/300?random=31"
+    },
+    {
+      "id": "cultura-8",
+      "titulo": "Una mujer llena de vicios - Viña del MarRegión de Valparaíso5 febTeatroTaller de...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Coquimbo",
+        "comuna": "La Serena",
+        "lugar": "Una mujer llena de vicios - Viña del MarRegión de ..."
+      },
+      "tipo": "Música",
+      "descripcion": "Una mujer llena de vicios - Viña del MarRegión de Valparaíso5 febTeatroTaller de arena kinética para infancias: jugar, crear y sentir.Región de CoquimboGratis5 febMuseos en veranoPresentación literaria de Atacama a Elqui: \"Visiones para Gabriela\" y \"Gabriela de los Valles\"Región de CoquimboGratis5 febGabriela MistralTeatro Tour: Revisitando La Serena con Miti y GaboRegión de CoquimboGratis5 febMuseos en veranoLos Vilos: Música y lecturas en tu biblioteca públicaRegión de CoquimboGratis5 febBibli",
+      "url": "https://chilecultura.gob.cl/events/35641",
+      "imagen": "https://picsum.photos/400/300?random=12"
+    },
+    {
+      "id": "cultura-9",
+      "titulo": "Una mujer llena de vicios - Viña del MarRegión de Valparaíso5 febTeatro...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Valparaíso",
+        "comuna": "Valparaíso",
+        "lugar": "Una mujer llena de vicios - Viña del MarRegión de ..."
+      },
+      "tipo": "Teatro",
+      "descripcion": "Una mujer llena de vicios - Viña del MarRegión de Valparaíso5 febTeatro",
+      "url": "https://chilecultura.gob.cl/events/35641",
+      "imagen": "https://picsum.photos/400/300?random=20"
+    },
+    {
+      "id": "cultura-10",
+      "titulo": "Taller de arena kinética para infancias: jugar, crear y sentir.Región de Coquimb...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Coquimbo",
+        "comuna": "Coquimbo",
+        "lugar": "Taller de arena kinética para infancias: jugar, cr..."
+      },
+      "tipo": "Exposición",
+      "descripcion": "Taller de arena kinética para infancias: jugar, crear y sentir.Región de CoquimboGratis5 febMuseos en verano",
+      "url": "https://chilecultura.gob.cl/events/36378",
+      "imagen": "https://picsum.photos/400/300?random=2"
+    },
+    {
+      "id": "cultura-11",
+      "titulo": "Presentación literaria de Atacama a Elqui: \"Visiones para Gabriela\" y \"Gabriela ...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Coquimbo",
+        "comuna": "Coquimbo",
+        "lugar": "Presentación literaria de Atacama a Elqui: \"Vision..."
+      },
+      "tipo": "Exposición",
+      "descripcion": "Presentación literaria de Atacama a Elqui: \"Visiones para Gabriela\" y \"Gabriela de los Valles\"Región de CoquimboGratis5 febGabriela Mistral",
+      "url": "https://chilecultura.gob.cl/events/36898",
+      "imagen": "https://picsum.photos/400/300?random=3"
+    },
+    {
+      "id": "cultura-12",
+      "titulo": "Teatro Tour: Revisitando La Serena con Miti y GaboRegión de CoquimboGratis5 febM...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Coquimbo",
+        "comuna": "La Serena",
+        "lugar": "Teatro Tour: Revisitando La Serena con Miti y Gabo..."
+      },
+      "tipo": "Teatro",
+      "descripcion": "Teatro Tour: Revisitando La Serena con Miti y GaboRegión de CoquimboGratis5 febMuseos en verano",
+      "url": "https://chilecultura.gob.cl/events/36928",
+      "imagen": "https://picsum.photos/400/300?random=20"
+    },
+    {
+      "id": "cultura-13",
+      "titulo": "Los Vilos: Música y lecturas en tu biblioteca públicaRegión de CoquimboGratis5 f...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Coquimbo",
+        "comuna": "Coquimbo",
+        "lugar": "Los Vilos: Música y lecturas en tu biblioteca públ..."
+      },
+      "tipo": "Música",
+      "descripcion": "Los Vilos: Música y lecturas en tu biblioteca públicaRegión de CoquimboGratis5 febBiblioverano",
+      "url": "https://chilecultura.gob.cl/events/36997",
+      "imagen": "https://picsum.photos/400/300?random=11"
+    },
+    {
+      "id": "cultura-14",
+      "titulo": "Salamanca: Música y lecturas en tu biblioteca públicaRegión de CoquimboGratis5 f...",
+      "fecha": "2026-02-13",
+      "hora": "19:00",
+      "ubicacion": {
+        "region": "Coquimbo",
+        "comuna": "Coquimbo",
+        "lugar": "Salamanca: Música y lecturas en tu biblioteca públ..."
+      },
+      "tipo": "Música",
+      "descripcion": "Salamanca: Música y lecturas en tu biblioteca públicaRegión de CoquimboGratis5 febBiblioverano",
+      "url": "https://chilecultura.gob.cl/events/36998",
+      "imagen": "https://picsum.photos/400/300?random=12"
+    }
+  ]
+}

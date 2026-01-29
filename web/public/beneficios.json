@@ -1,0 +1,114 @@
+{
+  "fecha_actualizacion": "2026-01-29T13:11:29.015731",
+  "total": 12,
+  "beneficios": [
+    {
+      "id": "demo-bc-1",
+      "banco": "Banco de Chile",
+      "titulo": "Descuentos en entretenimiento",
+      "descripcion": "Hasta 40% de descuento en cines, teatros y conciertos con tu tarjeta de crédito.",
+      "categoria": "Entretenimiento",
+      "url": "https://www.bancochile.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015217"
+    },
+    {
+      "id": "demo-bc-2",
+      "banco": "Banco de Chile",
+      "titulo": "Beneficios en viajes",
+      "descripcion": "Descuentos exclusivos en aerolíneas y hoteles asociados. Ahorra en tus próximas vacaciones.",
+      "categoria": "Viajes",
+      "url": "https://www.bancochile.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015240"
+    },
+    {
+      "id": "demo-bc-3",
+      "banco": "Banco de Chile",
+      "titulo": "Cashback en compras retail",
+      "descripcion": "Recibe hasta 5% de cashback en todas tus compras en tiendas participantes.",
+      "categoria": "Retail",
+      "url": "https://www.bancochile.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015245"
+    },
+    {
+      "id": "demo-santander-1",
+      "banco": "Santander",
+      "titulo": "Descuentos en gastronomía",
+      "descripcion": "2x1 en restaurantes seleccionados los días lunes y martes con tu tarjeta Santander.",
+      "categoria": "Gastronomía",
+      "url": "https://www.santander.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015250"
+    },
+    {
+      "id": "demo-santander-2",
+      "banco": "Santander",
+      "titulo": "Puntos LifeMiles",
+      "descripcion": "Acumula puntos en cada compra y canjéalos por millas aéreas en más de 20 aerolíneas.",
+      "categoria": "Viajes",
+      "url": "https://www.santander.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015254"
+    },
+    {
+      "id": "demo-santander-3",
+      "banco": "Santander",
+      "titulo": "Descuentos en educación",
+      "descripcion": "Hasta 20% de descuento en matrículas y mensualidades de instituciones educacionales asociadas.",
+      "categoria": "Educación",
+      "url": "https://www.santander.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015258"
+    },
+    {
+      "id": "demo-bci-1",
+      "banco": "BCI",
+      "titulo": "Descuentos en farmacias",
+      "descripcion": "15% de descuento en farmacias cruz verde y salcobrand con tu tarjeta BCI.",
+      "categoria": "Salud",
+      "url": "https://www.bci.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015261"
+    },
+    {
+      "id": "demo-bci-2",
+      "banco": "BCI",
+      "titulo": "Beneficios en combustibles",
+      "descripcion": "Acumula puntos por cada litro de bencina en Copec y Shell.",
+      "categoria": "Transporte",
+      "url": "https://www.bci.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015265"
+    },
+    {
+      "id": "demo-bci-3",
+      "banco": "BCI",
+      "titulo": "Descuentos en viajes nacionales",
+      "descripcion": "Hasta 30% de descuento en hoteles y paquetes turísticos en el norte y sur de Chile.",
+      "categoria": "Viajes",
+      "url": "https://www.bci.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015269"
+    },
+    {
+      "id": "demo-estado-1",
+      "banco": "Banco Estado",
+      "titulo": "Descuentos en cines",
+      "descripcion": "2x1 en entradas de cine los días miércoles con CuentaRUT.",
+      "categoria": "Entretenimiento",
+      "url": "https://www.bancoestado.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015272"
+    },
+    {
+      "id": "demo-estado-2",
+      "banco": "Banco Estado",
+      "titulo": "Descuentos en transporte",
+      "descripcion": "15% de descuento en pasajes de buses interurbanos comprados con tarjeta BancoEstado.",
+      "categoria": "Transporte",
+      "url": "https://www.bancoestado.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015276"
+    },
+    {
+      "id": "demo-estado-3",
+      "banco": "Banco Estado",
+      "titulo": "Beneficios en retail",
+      "descripcion": "Hasta 6 cuotas sin interés en tiendas asociadas con tu tarjeta de crédito.",
+      "categoria": "Retail",
+      "url": "https://www.bancoestado.cl",
+      "fecha_extraccion": "2026-01-29T13:11:29.015279"
+    }
+  ]
+}
